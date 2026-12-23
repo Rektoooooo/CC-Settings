@@ -1,6 +1,7 @@
 <div align="center">
   <h1><img src="icon-rounded.png" width="96" align="absmiddle">&nbsp; CC Settings</h1>
   <p><strong>A native macOS app for managing Claude Code configuration.</strong><br>Settings, profiles, permissions, hooks, MCP servers, sessions, and more — no more hand-editing JSON.</p>
+  <p>Made by <a href="https://x.com/Rektoooooo">@Rektoooooo on X</a></p>
   <p>
     <a href="https://github.com/Rektoooooo/CC-Settings/releases/latest"><img src="https://img.shields.io/github/v/release/Rektoooooo/CC-Settings?label=Download&color=orange" alt="Download"></a>
     <a href="https://github.com/Rektoooooo/CC-Settings"><img src="https://img.shields.io/badge/macOS-26.0%2B-blue?logo=apple" alt="macOS"></a>
